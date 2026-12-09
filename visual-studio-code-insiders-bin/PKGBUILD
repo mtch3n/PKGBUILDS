@@ -3,7 +3,7 @@
 
 pkgname=visual-studio-code-insiders-bin
 _pkgname=visual-studio-code-insiders
-pkgver=1796807306
+pkgver=1796816212
 pkgrel=1
 pkgdesc="Visual Studio Code Insiders (vscode): Editor for building and debugging modern web and cloud applications (official binary version)"
 arch=('x86_64')
@@ -27,10 +27,10 @@ source=(code-${pkgver}.desktop.in::https://raw.githubusercontent.com/microsoft/v
         code-${pkgver}-url-handler.desktop.in::https://raw.githubusercontent.com/microsoft/vscode/master/resources/linux/code-url-handler.desktop
         code-${pkgver}-workspace.xml.in::https://raw.githubusercontent.com/microsoft/vscode/master/resources/linux/code-workspace.xml
         ${_pkgname}-bin.sh)
-source_x86_64=(code_x64_1796807306.tar.gz::https://vscode.download.prss.microsoft.com/dbazure/download/insider/c1c08d4bc39acf595a956a93846b9cd257d466af/code-insider-x64-1796807306.tar.gz)
+source_x86_64=(code_x64_1796816212.tar.gz::https://vscode.download.prss.microsoft.com/dbazure/download/insider/857560b3576c70758f05412c2b8b2a10ae506d4e/code-insider-x64-1796816212.tar.gz)
 
 sha256sums=('2b36d3a8c70fcead5258dd0855be0782305b23a00448f0eef11ee4ea462193a0' 'c361efa7e02fcad759ed80d2fbab67877f33219b981578af6fffaf18aeb12d9b' '3af748dd6578a1775e8eb7248ba397b7e11840df2ea6ee234ff76fee3dc306cf' '4ba4e7bb90c05089a2aed7e1fbfade57f6878aebe8c3166c82dcaefc45141372')
-sha256sums_x86_64=('9a3e89cdb9083cad1244ad7037436bf69be0eab8df36b334d8c535716689751b')
+sha256sums_x86_64=('2fea4268a2ec828c6f76a808e2aa75d31f0f3b96668938f2868e5d459407d987')
 
 _set_meta_info() {
   sed 's/@@NAME_LONG@@/Visual Studio Code Insiders/g' "$1" |\
